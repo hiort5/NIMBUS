@@ -1,0 +1,21 @@
+# OS & Editor Files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.log
+~$*
+.vscode/
+.idea/
+
+# Deployment & Archive Bundles
+*.zip
+*.tar.gz
+
+# Local Academic Report Working Files (clean PNG exports are tracked in docs/diagrams/)
+DFD_Report_Diagrams/
+
+# Private Career & Placement Materials (kept local)
+career-materials/
+
+# Environment / Secret Overrides
+.env

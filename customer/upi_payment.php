@@ -74,9 +74,9 @@ if (isset($_POST['paid'])) {
     exit();
 }
 
-// Configured UPI details
-$upi_id = "riorohit555@oksbi";
-$payee_name = "Rohit";
+// Configured UPI details (Demo placeholder for public repository)
+$upi_id = "nimbus.demo@upi";
+$payee_name = "Nimbus Restaurant";
 $amount = number_format($total, 2, '.', '');
 $table_no = $session['table_no'];
 $note = "Table " . $table_no . " Bill";

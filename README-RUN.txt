@@ -1,31 +1,35 @@
 ===================================================
-  Nimbus Smart Restaurant - Quick Start Guide
+  NIMBUS - Smart Restaurant Quick Start Guide
 ===================================================
 
-PROJECT LOCATION:
-  C:\xampp\htdocs\smart_restaurant
+PROJECT PLACEMENT (XAMPP):
+  Place this project folder inside your XAMPP htdocs directory, e.g.:
+    <XAMPP_DIR>\htdocs\smart_restaurant   (or <XAMPP_DIR>\htdocs\NIMBUS-)
 
 REQUIREMENTS:
-  - XAMPP (Apache + MySQL) installed at C:\xampp
+  - XAMPP (Apache + PHP 8.x + MySQL / MariaDB)
 
-HOW TO START:
-  1. Double-click "run.bat" in this folder
-  2. It will automatically:
-     - Start Apache (if not already running)
-     - Start MySQL (if not already running)
-     - Open the app in your default browser
+DATABASE SETUP:
+  1. Start Apache and MySQL in XAMPP Control Panel
+  2. Open http://localhost/phpmyadmin/
+  3. Create a database named: smart_restaurant
+  4. Select "smart_restaurant" -> Import -> choose "database/nimbus.sql" -> Go
+  5. Verify credentials in config/db.php (default XAMPP: root / empty password)
 
-APPLICATION URL:
-  http://localhost/smart_restaurant/
+HOW TO START (WINDOWS):
+  Option 1: Double-click "run.bat" in this folder (auto-detects XAMPP on C:\ or D:\,
+            starts Apache & MySQL if needed, and opens the portal in your browser).
+  Option 2: Start Apache and MySQL manually in XAMPP Control Panel and open:
+            http://localhost/<folder-name>/
 
 HOW TO STOP XAMPP:
-  - Open XAMPP Control Panel (C:\xampp\xampp-control.exe)
+  - Open XAMPP Control Panel (<XAMPP_DIR>\xampp-control.exe)
   - Click "Stop" next to Apache and MySQL
-  - Or close the terminal windows running the services
 
 PORTALS:
-  Customer:  http://localhost/smart_restaurant/customer/
-  Admin:     http://localhost/smart_restaurant/admin/
-  Kitchen:   http://localhost/smart_restaurant/kitchen/
-  Counter:   http://localhost/smart_restaurant/counter/
-
+  Landing Suite: http://localhost/<folder-name>/index.php
+  Customer:      http://localhost/<folder-name>/customer/
+  Kitchen KDS:   http://localhost/<folder-name>/kitchen/dashboard.php
+  Counter POS:   http://localhost/<folder-name>/counter/dashboard.php
+  Admin Portal:  http://localhost/<folder-name>/admin/login.php
+                 (Demo credentials: admin / admin123)
